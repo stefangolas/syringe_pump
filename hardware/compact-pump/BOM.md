@@ -7,13 +7,19 @@ listed separately.
 
 | Item | Specification | Qty | Source |
 |---|---|---:|---|
-| Stepper motor | NEMA 17 bipolar, 40 mm long, 5 mm shaft, about 45 N·cm | 1 | [search](https://www.amazon.com/s?k=STEPPERONLINE+Nema+17+40mm+45Ncm+5mm+shaft) |
+| Stepper motor | Slim NEMA 17 bipolar, 1.8°, body about 21 mm long, 5 mm shaft 20 mm long, 1.0 A, 16 N·cm: STEPPERONLINE 17HS08-1004S | 1 | [StepperOnline](https://www.omc-stepperonline.com/nema-17-bipolar-1-8deg-16ncm-22-6oz-in-1a-3-7v-42x42x20mm-4-wires-17hs08-1004s) |
 | Shaft coupling | Flexible, 5 mm to 5 mm | 1 | [Amazon](https://www.amazon.com/dp/B01EFFBM4I) |
 | Guide rod | Hardened round shaft, 6 × 150 mm | 2 | [Amazon, 2-pack](https://www.amazon.com/dp/B08HYFWS1G) |
 | Linear bearing | LM6UU, 6 × 12 × 19 mm | 2 | [search](https://www.amazon.com/s?k=LM6UU+6x12x19+linear+bearing) |
 | Lead screw | Fully threaded rod, M5-0.8 × 120 mm | 1 | [search](https://www.amazon.com/s?k=M5-0.8x120mm+fully+threaded+rod) |
 | Knob | M5-0.8 male thread, 50 mm stud | 1 | [search](https://www.amazon.com/s?k=M5+x+50mm+male+threaded+clamping+knob) |
 | Syringe | 60 mL; see [syringe fit](README.md#before-you-print) | 1 | |
+
+The slim motor has about a third of the holding torque of the 40 mm, 45 N·cm
+motor in the original Poseidon design, so it will stall at a lower syringe
+pressure. If yours skips steps, the 40 mm motor fits the same mount and sticks
+out about 19 mm further at the back. Choose a 1.8° motor either way: the software
+assumes that step angle.
 
 ## Fasteners
 
@@ -30,8 +36,8 @@ but check that it includes eight M3 × 20 screws. M5 nuts:
 [search](https://www.amazon.com/s?k=M5-0.8+hex+nuts+304+stainless).
 
 A saved [Amazon cart](https://share-a-cart.com/get/8DYLO) holds the mechanical
-parts. It was $75.11 before tax and shipping on 2026-08-23. It was made before
-the fastener counts above were corrected, so check it against these tables.
+parts. It was $75.11 before tax and shipping on 2026-08-23. It predates the
+slim motor and the corrected fastener counts, so check it against these tables.
 
 ## Electronics
 

@@ -58,7 +58,8 @@ coupling. The "motor end" is the end with the square motor mount.
 5. Move the carriage until the paddle drops into the round pocket and the stem
    sits in the lower clamp.
 6. Fit the upper clamp over the stem. Secure it with two M3 × 16 screws and
-   nuts, with a washer under each head and nut. Tighten until snug; the plastic
+   nuts, with a washer under each head and nut.
+   Put the heads on the syringe side, where they take up less travel. Tighten until snug; the plastic
    is only 3 mm and 5 mm thick here.
 7. Tighten the knob until the barrel cannot slide.
 
@@ -69,7 +70,7 @@ upper clamp and lift the syringe out.
 
 1. With power off, wire the motor using the
    [pinout](../../README.md#hardware-motor-pinout), and set the A4988 current
-   limit. Never connect or disconnect a motor while it is powered.
+   limit no higher than the motor's rating (1.0 A for the BOM motor). Never connect or disconnect a motor while it is powered.
 2. Remove the syringe and put the carriage mid-travel. Make a small move and
    check the direction: `dispense` must move the carriage toward the syringe
    end. If it goes the wrong way, power off and swap the two wires of one coil.

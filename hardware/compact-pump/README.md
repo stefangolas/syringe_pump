@@ -6,8 +6,9 @@ the carriage can both push and pull the plunger.
 
 ![Assembled pump](assembly.png)
 
-*The motor in this render is drawn at half depth. The BOM specifies a normal
-40 mm motor, which sticks out about 19 mm further at the back.*
+[View the full assembly in 3D](stl/compact-pump-assembly.stl): GitHub opens the
+STL in a viewer you can rotate. It is for viewing only; print the separate parts
+below.
 
 - [Bill of materials](BOM.md)
 - [Assembly](ASSEMBLY.md)
