@@ -357,6 +357,33 @@ in as `rinse_pump_array`. Nothing in this repo provides one.
 - **Pi:** built into the image — Flask, Flask-Caching, Redis, and `RPi.GPIO`
   from Raspberry Pi OS's own `python3-rpi.gpio` package
 
+## Citation
+
+The [compact pump hardware](hardware/compact-pump/README.md) is adapted from the
+Poseidon syringe pump by the Pachter Lab at Caltech
+([pachterlab/poseidon](https://github.com/pachterlab/poseidon)). If you use it,
+please cite their paper:
+
+Booeshaghi, A. S., Beltrame, E. da V., Bannon, D., Gehring, J. & Pachter, L.
+Principles of open source bioinstrumentation applied to the poseidon syringe
+pump system. *Scientific Reports* **9**, 12385 (2019).
+<https://doi.org/10.1038/s41598-019-48815-9>
+
+```bibtex
+@article{booeshaghi2019poseidon,
+  title   = {Principles of open source bioinstrumentation applied to the poseidon syringe pump system},
+  author  = {Booeshaghi, A. Sina and Beltrame, Eduardo da Veiga and Bannon, Dylan and Gehring, Jase and Pachter, Lior},
+  journal = {Scientific Reports},
+  volume  = {9},
+  pages   = {12385},
+  year    = {2019},
+  doi     = {10.1038/s41598-019-48815-9}
+}
+```
+
 ## License
 
 MIT License
+
+The parts in `hardware/compact-pump/` are under Poseidon's
+[BSD 2-Clause license](hardware/compact-pump/LICENSE).

@@ -39,6 +39,16 @@ The syringe brace is the unmodified Poseidon part.
 - **Status.** Fit and travel were checked in CAD only. Check both on the printed
   parts before using the pump with liquid.
 
+## Citation
+
+Adapted from [pachterlab/poseidon](https://github.com/pachterlab/poseidon). If
+you use this hardware, please cite:
+
+Booeshaghi, A. S., Beltrame, E. da V., Bannon, D., Gehring, J. & Pachter, L.
+Principles of open source bioinstrumentation applied to the poseidon syringe
+pump system. *Scientific Reports* **9**, 12385 (2019).
+<https://doi.org/10.1038/s41598-019-48815-9>
+
 ## License
 
 These parts derive from Poseidon, copyright (c) 2018 Pachter Lab, and are under
