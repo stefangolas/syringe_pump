@@ -20,3 +20,5 @@ uv.lock                    text eol=lf
 # Don't let git mangle these.
 *.rdb                      binary
 *.pyc                      binary
+*.stl                      binary
+*.step                     binary

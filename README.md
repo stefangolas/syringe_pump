@@ -4,6 +4,7 @@ A Raspberry Pi syringe pump controller: a Flask server on the Pi driving up to
 three A4988 stepper drivers, and a Python client library for the controller PC.
 
 - [Client setup](CLIENT.md) — driving the pump from a controller PC
+- [Compact pump hardware](hardware/compact-pump/README.md) — printable parts, BOM and assembly
 - [Hardware: motor pinout](#hardware-motor-pinout)
 - [Flashing a Pi](#flashing-a-pi)
 - [HTTP API](#http-api)
